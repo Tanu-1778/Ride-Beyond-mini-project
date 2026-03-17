@@ -1,0 +1,82 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+}
+
+body{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-image: linear-gradient(to right, #0C2C55,#F5FBE6,#213C51);
+}
+
+#formbody{
+    background-color: whitesmoke;
+    height: 500px;
+    width: 470px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    box-shadow: 3px 3px 12px #0C2C55;
+    
+}
+
+
+
+#formitems{
+    height: 80px;
+    width: 450px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    margin: 6px;
+
+
+    
+}
+
+input{
+    height: 30px;
+    width: 300px;
+    text-align: center;
+    border: 2px solid lightgray;
+    border-radius: 20px;
+}
+
+button{
+    height: 20px;
+    width: 400px;
+    padding-bottom: 10px;
+    margin: 10px;
+    background-color: #0C2C55;
+    color: #EEEEEE;
+    border-radius: 20px;
+    margin-left: 40px;
+}
+button a{
+    text-decoration: none;
+    color: #EEEEEE;
+}
+
+button a:hover{
+    box-shadow: #EEEEEE;
+    background-color: #F5FBE6;
+    color: #023D93;
+    border: #023D93;
+
+}
+
+button:hover{
+    box-shadow: #EEEEEE;
+    background-color: #F5FBE6;
+    color: #023D93;
+} 
